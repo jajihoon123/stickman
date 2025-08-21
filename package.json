@@ -1,0 +1,21 @@
+{
+  "name": "stickman-fight",
+  "version": "1.0.0",
+  "description": "2D Stickman Fighting Game with Online Multiplayer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "game",
+    "multiplayer",
+    "stickman"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
